@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoices & Reports</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header  class="topbar">
+        <h1>Invoices & Reports</h1>
+        <nav>
+            <a href="vendor.html">Bookings</a>
+            <a href="drivers.html">Drivers</a>
+            <a href="vehicles.html">Vehicles</a>
+            <a href="invoices.html" class="same">Invoices</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Submit Invoice</h2>
+            <form id="invoiceForm">
+                <input type="text" id="bookingRef" placeholder="Booking ID" required>
+                <input type="text" id="amount" placeholder="Amount" required>
+                <button type="submit">Submit Invoice</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Invoices</h2>
+            <table id="invoicesTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Booking</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

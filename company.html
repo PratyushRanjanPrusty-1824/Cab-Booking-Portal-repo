@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header  class="topbar">
+        <h1>Comapny Dashboard</h1>
+        <nav>
+        <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Create Booking</h2>
+            <form id="bookingForm">
+                <input type="text" id="guestName" placeholder="Guest Name" required>
+                <input type="text" id="pickup" placeholder="Pickup Location" required>
+                <input type="text" id="dropoff" placeholder="Drop Location" required>
+                <input type="date" id="tripDate" placeholder="Date" required>
+                <input type="time" id="tripTime" placeholder="Time" required>
+                <select title="vehicle Type" id="vehicleType">
+                    <option value="Sedan">Sedan</option>
+                    <option value="Hatchback">Hatchback</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Luxury">Luxury</option>
+                </select>
+                <button type="submit">Submit Booking</button>
+            </form>
+        </section>
+
+        <section class="card"> 
+            <h2>Upcoming Bookings</h2>
+            <table id="companyBookings">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Guest</th>
+                        <th>Pickup</th>
+                        <th>Drop</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

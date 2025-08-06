@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Managment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>Driver Managment</h1>
+        <nav>
+            <a href="vendor.html">Bookings</a>
+            <a href="drivers.html" class="same">Drivers</a>
+            <a href="vehicles.html">Vehicles</a>
+            <a href="invoices.html">Invoices</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Add New Drivers</h2>
+            <form id="driverForm">
+                <input type="text" id="driverName" placeholder="Driver Name" required>
+                <input type="text" id="licenseNo" placeholder="License Number" required>
+                <input type="text" id="vehicleAssign" placeholder="Assigned Vehicle" required>
+                <input type="text" id="phone" placeholder="Phone Number" required>
+                <button type="submit">Add Drivers</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Driver List</h2>
+            <table id="driversTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>License</th>
+                        <th>Vehicle</th>
+                        <th>Phone</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

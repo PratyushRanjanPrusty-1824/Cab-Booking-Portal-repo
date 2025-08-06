@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor DashBoard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header  class="topbar">
+        <h1>Vendor DashBoard</h1>
+        <nav>
+        <a href="vendor.html" class="same">Bookings</a>
+        <a href="drivers.html">Drivers</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="invoices.html">Invoices</a>
+        <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Live Booking Requests</h2>
+            <table id="vendorRequests">
+                <thead>
+                    <tr>
+                        <th>TD</th>
+                        <th>Guest</th>
+                        <th>Pickup</th>
+                        <th>Drop</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>All Bookings</h2>
+            <table ds="vendorBookings">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Status</th>
+                        <th>Driver</th>
+                        <Th>vehicle</Th>
+                        <th>Company</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

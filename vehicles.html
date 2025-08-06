@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Managment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>Vehicle Managment</h1>
+        <nav>
+            <a href="vendor.html">Bookings</a>
+            <a href="drivers.html">Drivers</a>
+            <a href="vehicles.html" class="same">Vehicles</a>
+            <a href="invoices.html">Invoices</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Add New Vehicle</h2>
+            <form id="vehicleForm">
+                <input type="text" id="vehicleType" placeholder="Vehicle Type" required>
+                <input type="text" id="plateNumber" placeholder="Plate Number" required>
+                <input type="text" id="model" placeholder="Model" required>
+                <button type="submit">Add Vehicle</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Vehicle list</h2>
+            <table id="vehiclesTable">
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>Plate</th>
+                        <th>Model</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
